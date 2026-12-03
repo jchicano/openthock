@@ -1,0 +1,4 @@
+Recorded by Mechvibes (https://github.com/hainguyents13/mechvibes).
+Mechvibes is released under the MIT License.
+Source pack: soundpacks/keyboard/topre-purple-hybrid-pbt
+Extracted per-key down/up segments for OpenThock.

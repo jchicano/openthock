@@ -1,0 +1,3 @@
+Recordings: "Mechanical Keyboard 'Cherry Blue Switches'" by EricsSoundschmiede, https://freesound.org/s/382057/ (CC0 1.0).
+Sliced and leveled for Keyslam (https://github.com/gumruyanzh/keyslam-packs), CC0 1.0.
+Per-group alpha, space, enter, backspace and modifier takes across four intensity tiers; converted to 48 kHz mono for OpenThock.
